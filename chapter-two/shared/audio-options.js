@@ -3,7 +3,7 @@
   journey:{name:'探索配樂',note:'行走與探索地圖時的背景音樂',key:'erion-region-soundscape-v1',field:'music',value:.30},
   battle:{name:'戰鬥配樂',note:'進入戰鬥自動播放的音樂',key:'erion-r1-battle-music-v1',field:'volume',value:.28},
   ambience:{name:'環境聲',note:'流水、風聲與場景中的工作聲',key:'erion-region-soundscape-v1',field:'ambience',value:.55},
-  effects:{name:'特效聲',note:'攻擊、技能、受擊、劇情及工坊效果聲',key:'erion-effects-output-v1',field:'volume',value:1}
+  effects:{name:'特效聲',note:'攻擊、技能（含女神護佑）、受擊、劇情及工坊效果聲',key:'erion-effects-output-v1',field:'volume',value:1}
  };
  const clamp=v=>Math.max(0,Math.min(1,Number(v)||0));
  const read=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch{return {}}};

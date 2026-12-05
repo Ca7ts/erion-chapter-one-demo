@@ -3,7 +3,7 @@
  let pending=null,generation=0,controller=null;
  window.LoadBattlePresentation=()=>{
   if(pending)return pending;const token=generation;controller=new AbortController();const signal=controller.signal;
-  pending=import('../../battle.min.js').then(m=>m.createBattlePresentation({signal})).then(v=>{
+  pending=import('../../battle.min.js?sha256=916d24f728592db37af95d59e0c02ddc0eec6832cfc1aa0d5a5b5f1a6939b3ec').then(m=>m.createBattlePresentation({signal})).then(v=>{
    if(token!==generation){v.dispose();return null;}return window.BattlePresentation=v;
   }).catch(e=>{if(e.name!=='AbortError')console.error('Battle presentation',e);if(token===generation)pending=null;return null;});
   return pending;
