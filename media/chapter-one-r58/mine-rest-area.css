@@ -1,0 +1,215 @@
+/* This layout belongs only to the mine shelter; other original dialogs keep their UI. */
+body #info[data-rest-ui="compact-r1"][open] {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: min(450px, calc(100% - 28px));
+  height: auto;
+  max-height: calc(100% - 28px);
+  min-height: 0;
+  inset: 50% 14px auto auto;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 12px 15px;
+  overflow: hidden;
+}
+body #info[data-rest-ui="compact-r1"] #info-category {
+  display: none;
+}
+body #info[data-rest-ui="compact-r1"] #info-title {
+  flex: none;
+  min-height: 0;
+  margin: 0 0 8px;
+  padding: 9px 30px 9px 13px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+body #info[data-rest-ui="compact-r1"] #info-body {
+  flex: 0 1 auto !important;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+body #info[data-rest-ui="compact-r1"] .mr-lead {
+  margin: 0 0 10px;
+  color: #d1c6ad;
+  font-size: 13px;
+  line-height: 1.5;
+}
+body #info[data-rest-ui="compact-r1"] .mr-rest {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 112px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid #85704a80;
+  border-radius: 4px;
+  background: linear-gradient(110deg, #28251ee8, #141b19d9);
+}
+body #info[data-rest-ui="compact-r1"] .mr-vitals p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+body #info[data-rest-ui="compact-r1"] .mr-vitals strong {
+  color: #f5e0ad;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+body #info[data-rest-ui="compact-r1"] .mr-supply-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 13px 0 7px;
+  font-size: 14px;
+}
+body #info[data-rest-ui="compact-r1"] .mr-wallet {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #f1d398;
+  font-size: 12px;
+  white-space: nowrap;
+}
+body #info[data-rest-ui="compact-r1"] .mr-wallet > :first-child {
+  display: inline-block;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  min-width: 0;
+  margin: 0;
+  object-fit: contain;
+}
+body #info[data-rest-ui="compact-r1"] .mr-supply-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+}
+body #info[data-rest-ui="compact-r1"] .mr-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 112px;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid #7c694958;
+  border-radius: 4px;
+  background: linear-gradient(100deg, #232821df, #161a18cf);
+}
+body #info[data-rest-ui="compact-r1"] .mr-item-icon,
+body #info[data-rest-ui="compact-r1"] .mr-item-icon > * {
+  display: block;
+  width: 42px;
+  height: 42px;
+  min-width: 0;
+  margin: 0;
+  object-fit: contain;
+}
+body #info[data-rest-ui="compact-r1"] .mr-item-info { min-width: 0; }
+body #info[data-rest-ui="compact-r1"] .mr-item-info h3 {
+  margin: 0 0 2px;
+  padding: 0;
+  color: #f5dfb3;
+  font-size: 15px;
+  line-height: 1.35;
+}
+body #info[data-rest-ui="compact-r1"] .mr-item-info p,
+body #info[data-rest-ui="compact-r1"] .mr-item-info small {
+  display: block;
+  margin: 0;
+  color: #c8c6b6;
+  font-size: 12px;
+  line-height: 1.45;
+}
+body #info[data-rest-ui="compact-r1"] .mr-item-info small { color: #aeb6af; }
+body #info[data-rest-ui="compact-r1"] .mr-result {
+  margin: 7px 0 0;
+  padding: 7px 9px;
+  border-left: 2px solid #cfb67c;
+  background: #3b3c282e;
+  color: #e9d9b0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+body #info[data-rest-ui="compact-r1"] button.mr-purchase,
+body #info[data-rest-ui="compact-r1"] button.mr-rest-button {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 6px 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+body #info[data-rest-ui="compact-r1"] .talk-label { font: inherit; }
+body #info[data-rest-ui="compact-r1"] #info-actions {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+}
+body #info[data-rest-ui="compact-r1"] #info-actions button {
+  flex: none;
+  width: auto;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 7px 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+body #info[data-rest-ui="compact-r1"] .close {
+  top: 1px;
+  right: 1px;
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  padding: 0;
+}
+@media (max-width: 600px) {
+  body.mobile-game #info[data-rest-ui="compact-r1"][open],
+  body #info[data-rest-ui="compact-r1"][open] {
+    position: fixed;
+    inset: 0;
+    transform: none;
+    width: calc(100% - 16px);
+    height: fit-content !important;
+    max-height: calc(var(--game-vh, 100dvh) - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    margin: auto;
+    padding: 10px !important;
+    border-width: 12px;
+  }
+  body #info[data-rest-ui="compact-r1"] #info-title {
+    margin: 0 0 7px !important;
+    padding: 8px 36px 8px 10px !important;
+    font-size: 18px;
+  }
+  body #info[data-rest-ui="compact-r1"] .mr-rest { grid-template-columns: minmax(0, 1fr) 100px; gap: 8px; padding: 8px; }
+  body #info[data-rest-ui="compact-r1"] .mr-item { grid-template-columns: 32px minmax(0, 1fr) 96px; gap: 7px; padding: 8px; }
+  body #info[data-rest-ui="compact-r1"] .mr-item-icon,
+  body #info[data-rest-ui="compact-r1"] .mr-item-icon > * { width: 32px; height: 32px; }
+}
+@media (max-width: 360px) {
+  body #info[data-rest-ui="compact-r1"] #info-title { font-size: 16px !important; }
+  body #info[data-rest-ui="compact-r1"] .mr-item {
+    grid-template-columns: minmax(0, 1fr) 90px;
+    gap: 6px;
+    padding: 8px 6px;
+  }
+  body #info[data-rest-ui="compact-r1"] .mr-item-icon { display: none; }
+  body #info[data-rest-ui="compact-r1"] .mr-rest { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  body #info[data-rest-ui="compact-r1"] .mr-vitals { display: flex; gap: 12px; }
+  body #info[data-rest-ui="compact-r1"] .mr-vitals p { display: block; flex: 1; }
+  body #info[data-rest-ui="compact-r1"] .mr-vitals p > * { display: block; }
+  body #info[data-rest-ui="compact-r1"] .mr-item-info h3 { font-size: 14px; }
+  body #info[data-rest-ui="compact-r1"] .mr-item-info p { font-size: 11px; }
+}
